@@ -1,0 +1,10 @@
+[package]
+name = "Axum_Course"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.8"
+json = "0.12.4"
+serde_json = "1.0.149"
+tokio = { version = "1.50.0", features = ["full"] }
