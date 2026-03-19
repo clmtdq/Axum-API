@@ -9,7 +9,7 @@ Mini API HTTP en Rust avec Axum, construite pour pratiquer les bases :
 
 ## Stack
 
-- Rust (edition 2024)
+- Rust (2024)
 - [axum](https://crates.io/crates/axum)
 - [tokio](https://crates.io/crates/tokio)
 - [serde_json](https://crates.io/crates/serde_json)
